@@ -1,0 +1,33 @@
+export default function HomePage() {
+  return (
+    <main className="min-h-screen bg-gray-950 text-white">
+      <header className="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+        <h1 className="text-2xl font-bold text-green-400">Circular Economy Marketplace</h1>
+        <a href="#" className="bg-green-500 px-4 py-2 rounded-lg text-black font-semibold">Get Started</a>
+      </header>
+
+      <section className="max-w-6xl mx-auto px-6 py-20 text-center">
+        <h2 className="text-5xl font-bold mb-6">Turn Waste Into Value</h2>
+        <p className="text-gray-300 max-w-2xl mx-auto mb-8">
+          Connect buyers and sellers of reusable materials on one simple platform.
+        </p>
+        <a href="#features" className="bg-green-500 px-6 py-3 rounded-xl text-black font-semibold">Explore</a>
+      </section>
+
+      <section id="features" className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-6">
+        <div className="bg-gray-900 p-6 rounded-2xl">
+          <h3 className="text-xl font-semibold mb-2">Sell Waste</h3>
+          <p className="text-gray-400">Post available reusable materials.</p>
+        </div>
+        <div className="bg-gray-900 p-6 rounded-2xl">
+          <h3 className="text-xl font-semibold mb-2">Buy Smart</h3>
+          <p className="text-gray-400">Find affordable recycled resources.</p>
+        </div>
+        <div className="bg-gray-900 p-6 rounded-2xl">
+          <h3 className="text-xl font-semibold mb-2">Go Green</h3>
+          <p className="text-gray-400">Support a cleaner circular economy.</p>
+        </div>
+      </section>
+    </main>
+  );
+}
